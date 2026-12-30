@@ -1,0 +1,16 @@
+{
+  "surum": 1,
+  "kodlar": [
+    {
+      "ozet": "9855b23537631327b4d53800615e798e97dfa24ddbdcc172ef7fef180a8f05c0",
+      "baslangic": "2026-12-29T21:00:00Z",
+      "bitis": "2027-01-28T21:00:00Z",
+      "oduller": [
+        {
+          "tur": "altin",
+          "miktar": 100
+        }
+      ]
+    }
+  ]
+}
